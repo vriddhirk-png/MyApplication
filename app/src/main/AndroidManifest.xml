@@ -12,10 +12,41 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MyApplication">
         <activity
-            android:name=".constraints"
+            android:name=".recyclerview"
+            android:exported="true" />
+        <activity
+            android:name=".item_cart"
             android:exported="false" />
         <activity
-            android:name=".MainActivity2"
+            android:name="BottomNavigationActivity"
+            android:exported="true" />
+        <activity
+            android:name=".navbarActivity"
+            android:exported="false" />
+        <activity
+            android:name=".bottomnavigationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".bottom_nav_menu"
+            android:exported="false" />
+        <activity
+            android:name=".createActivity"
+            android:exported="false" />
+        <activity
+            android:name=".loginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".splashActivity"
+            android:exported="false" />
+
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+
+        <activity
+            android:name=".login2"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
